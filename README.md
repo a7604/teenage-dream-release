@@ -4,6 +4,8 @@ A one-page release site for a single, built as a reusable template for a studio'
 
 It has the cover, a player, the lyric video, credits and streaming links. The visuals react to the music: a ring of bars around the cover, a spinning vinyl, and a waveform you can click to seek. The song is analysed ahead of time, so this works even when the page is opened straight from disk.
 
+**Live:** https://a7604.github.io/teenage-dream-release/
+
 > Concept page for a portfolio task. Not affiliated with the artist or their label.
 
 ## Run it
